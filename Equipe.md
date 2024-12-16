@@ -1,5 +1,4 @@
 
-# Equipe
 
 Ana Ruth Soares - 553970
 
