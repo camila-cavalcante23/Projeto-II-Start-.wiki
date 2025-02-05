@@ -10,12 +10,10 @@ Jaqueline Portela- 476834
 
 Lucas Rodrigues - 493965
 
-Áurea Taissa - 507755
-
 # Divisão da Equipe 
 
 Prototipação e documentação
-*  Áurea Taissa
+*  Camila de Paiva 
 
 front-End
 * Camila de Paiva
