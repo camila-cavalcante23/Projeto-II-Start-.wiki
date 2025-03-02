@@ -12,8 +12,11 @@ Lucas Rodrigues - 493965
 
 # Divisão da Equipe 
 
-Prototipação e documentação
+Prototipação 
 *  Camila de Paiva 
+
+Documentação
+* Ana Ruth Soares 
 
 front-End
 * Camila de Paiva
