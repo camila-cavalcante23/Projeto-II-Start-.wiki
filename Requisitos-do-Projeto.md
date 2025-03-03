@@ -1,1 +1,1 @@
-link: https://docs.google.com/document/d/1RKO2CqTYcVVmMzakOZK96AXyQMyoJWvYrkiWhzU0Qx8/edit?usp=sharing
+[arterfato.pdf](https://github.com/user-attachments/files/19059639/arterfato.pdf)
