@@ -1,14 +1,14 @@
 
 
-Ana Ruth Soares - 553970
+Ana Ruth Soares 
 
-Camila de Paiva - 515002
+Camila de Paiva 
 
-Erik dos Santos - 555175
+Erik dos Santos
 
-Jaqueline Portela- 476834
+Jaqueline Portela
 
-Lucas Rodrigues - 493965
+Lucas Rodrigues
 
 # Divisão da Equipe 
 
